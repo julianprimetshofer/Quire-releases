@@ -52,10 +52,10 @@ Bei der Übertragung wird außerdem technisch bedingt Ihre IP-Adresse verarbeite
 **Zweck und Rechtsgrundlage:** Bearbeitung Ihres Anliegens und Verbesserung der App. Rechtsgrundlage ist Ihre Einwilligung, die Sie durch das Absenden erteilen (Art. 6 Abs. 1 lit. a DSGVO). Sie können sie jederzeit mit Wirkung für die Zukunft widerrufen, etwa per E-Mail; die bis dahin erfolgte Verarbeitung bleibt rechtmäßig. Die kurzzeitige Verarbeitung der IP-Adresse zum Schutz vor Missbrauch beruht auf dem berechtigten Interesse an einem funktionierenden Dienst (Art. 6 Abs. 1 lit. f DSGVO).
 
 **Empfänger und Speicherort:**
-- Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA, nimmt die Nachricht entgegen und leitet sie weiter (Cloudflare Workers). Die Protokollierung ist für diesen Dienst abgeschaltet. Datenschutzerklärung: https://www.cloudflare.com/de-de/privacypolicy/
-- GitHub, Inc. (Anschrift siehe oben) speichert die Nachricht als nicht öffentlichen Eintrag („Issue“) in einem privaten Repository, auf das nur der Verantwortliche Zugriff hat. Ein mitgesendetes Bild wird im selben privaten Repository abgelegt.
+- Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA, nimmt die Nachricht entgegen und leitet sie weiter (Cloudflare Workers). Ein mitgesendetes Bild wird bei Cloudflare gespeichert (Cloudflare Workers KV) und ist nur über eine zufällig erzeugte, nicht erratbare Adresse abrufbar, die ausschließlich im privaten Eintrag steht. Die Protokollierung ist für diesen Dienst abgeschaltet. Datenschutzerklärung: https://www.cloudflare.com/de-de/privacypolicy/
+- GitHub, Inc. (Anschrift siehe oben) speichert die Nachricht als nicht öffentlichen Eintrag („Issue“) in einem privaten Repository, auf das nur der Verantwortliche Zugriff hat.
 
-**Speicherdauer:** Feedback wird gelöscht, sobald Ihr Anliegen erledigt ist, spätestens jedoch zwölf Monate nach Eingang. Auf Ihren Wunsch löschen wir es früher.
+**Speicherdauer:** Feedback wird gelöscht, sobald Ihr Anliegen erledigt ist, spätestens jedoch zwölf Monate nach Eingang. Das geschieht automatisch: Einträge werden täglich geprüft und zwölf Monate nach Eingang endgültig gelöscht; Bilder verfallen zwölf Monate nach Eingang von selbst. Auf Ihren Wunsch löschen wir beides früher.
 
 ### 5. Übermittlung in die USA
 
@@ -128,10 +128,10 @@ Your IP address is also processed during transmission for technical reasons. It 
 **Purpose and legal basis:** handling your request and improving the app, based on the consent you give by sending (Art. 6(1)(a) GDPR). You can withdraw it at any time with effect for the future, for example by email; processing up to that point remains lawful. The brief processing of the IP address to prevent abuse is based on the legitimate interest in a working service (Art. 6(1)(f) GDPR).
 
 **Recipients and storage:**
-- Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA, receives the message and passes it on (Cloudflare Workers). Logging is switched off for this service. Privacy policy: https://www.cloudflare.com/privacypolicy/
-- GitHub, Inc. (address above) stores the message as a non-public entry ("issue") in a private repository that only the controller can access. An attached picture is stored in the same private repository.
+- Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA, receives the message and passes it on (Cloudflare Workers). An attached picture is stored at Cloudflare (Cloudflare Workers KV) and can only be retrieved through a randomly generated, unguessable address that appears only in the private entry. Logging is switched off for this service. Privacy policy: https://www.cloudflare.com/privacypolicy/
+- GitHub, Inc. (address above) stores the message as a non-public entry ("issue") in a private repository that only the controller can access.
 
-**Retention:** feedback is deleted once your request has been dealt with, and no later than twelve months after it was received. We delete it earlier on request.
+**Retention:** feedback is deleted once your request has been dealt with, and no later than twelve months after it was received. This happens automatically: entries are checked daily and permanently deleted twelve months after receipt; pictures expire on their own twelve months after receipt. We delete both earlier on request.
 
 ### 5. Transfers to the United States
 
