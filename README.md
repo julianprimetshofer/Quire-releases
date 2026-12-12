@@ -94,7 +94,9 @@ On macOS, use <kbd>Cmd</kbd> where <kbd>Ctrl</kbd> is shown.
 
 ## Privacy
 
-Your notes never leave your computer. Quire has no account, no cloud sync and no usage statistics. The only connection it makes on its own is the update check described above, which contacts GitHub to read the latest version number. Handwriting recognition runs locally.
+Your notes never leave your computer. Quire has no account, no cloud sync and no usage statistics, and handwriting recognition runs locally. The only connection it makes on its own is the update check described above, which contacts GitHub to read the latest version number. Feedback is sent only when you press *Send* in the feedback dialog, which shows beforehand exactly what will be transmitted.
+
+Details are in the [privacy policy](PRIVACY.md) (German and English).
 
 ## Reporting a problem
 
